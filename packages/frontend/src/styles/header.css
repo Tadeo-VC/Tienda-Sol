@@ -1,0 +1,318 @@
+.navbar {
+  background-color: #ffffff;
+  padding: 0.5rem 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 0 0 10px 10px;
+}
+
+.container.nav-content {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding: 0 4rem; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 75px;
+}
+
+.logo-img {
+  width: 70px;
+  height: auto;
+  display: block;
+  position: relative;
+  top: 15px;
+  left: -30px;
+}
+
+/* Auth buttons */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+/* Botones de login/register */
+.btn-register.small {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: 2px solid #b449ba;
+  background: #fff;
+  color: #b449ba;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  width: 120px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn-register.small:hover {
+  background: #b449ba;
+  color: #fff;
+}
+
+/* Contenedor de foto y logout */
+.profile-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-profile-img {
+  width: 40px;  /* antes 35px */
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #b449ba;
+  transition: transform 0.2s;
+  cursor: pointer;
+  position: relative;
+}
+
+.header-profile-img:hover {
+  transform: scale(1.1);
+}
+
+/* Botón de logout estilo puertita */
+.logout-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+  position: relative;
+  
+}
+
+.logout-icon {
+  width: 26px;  /* antes 22px */
+  height: 26px;
+  object-fit: contain;
+}
+
+.logout-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Carrito */
+.header-cart-img {
+  width: 30px;  /* antes 25px */
+  height: 30px;
+  object-fit: contain;
+  cursor: pointer;
+  position: relative;
+}
+
+.header-cart-img:hover {
+  transform: scale(1.1);
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.carrousel-frame {
+  min-height: 400px; /* el alto de tu carrusel */
+}
+
+.botonesSinSesion{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+@media (max-width: 1024px) {
+
+  .container.nav-content {
+    padding: 0 2rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    height: auto;
+    justify-content: space-around;
+  }
+
+  .logo-img {
+    width: 60px;
+    left: -10px;
+    top: 10px;
+  }
+
+  .auth-buttons {
+    gap: 0.5rem;
+  }
+
+  .profile-wrapper {
+    gap: 12px;
+  }
+
+  .header-profile-img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .header-cart-img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .logout-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .container.nav-content {
+    padding: 0 1.5rem;
+    justify-content: space-around;
+  }
+
+  .logo-img {
+    width: 55px;
+    top: 8px;
+    left: 0;
+  }
+
+  .btn-register.small {
+    width: 72px;
+    font-size: 0.75rem;
+    padding-left: 1px;
+    padding-right: 1px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+  }
+
+  .profile-wrapper {
+    gap: 10px;
+  }
+
+  .header-profile-img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header-cart-img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .logout-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .btn-register.small.login{
+    background-color: #b449ba;
+    color: white;
+  }
+
+  .btn-register.small{
+    padding-bottom: 5px;
+    padding-top: 5px;
+  }
+
+  .botonesSinSesion{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .navbar {
+    padding: 0.5rem 1rem;
+  }
+
+  .container.nav-content {
+    padding: 0;
+    height: auto;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .logo-img {
+    width: 50px;
+    top: 5px;
+    left: 0;
+  }
+
+  /* Ocultamos botones Login/Register */
+  .auth-buttons {
+    display: none;
+  }
+
+  .profile-wrapper {
+    gap: 12px;
+  }
+
+  .header-profile-img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .header-cart-img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .logout-icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.cart-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Icono de notificaciones */
+.notification-wrapper {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.notification-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+
+.notification-icon:hover {
+  transform: scale(1.1);
+}
+
+.notification-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  font-size: 10px;
+  padding: 2px 6px;
+  font-weight: bold;
+}
+
